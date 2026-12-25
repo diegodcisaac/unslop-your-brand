@@ -2,77 +2,106 @@
 
 # unslop-your-brand
 
-Your AI wrote your landing page. It sounds like everyone else's.
+**Paste a text. See which lines sound like everyone else's, and get a version that sounds like you.**
 
-`unslop-your-brand` is an agent skill that finds the generic claims, the empty adjectives and the borrowed category language in your hero, deck slide or launch post — then rewrites each failing line into something only you could say.
+[Em português](#em-português)
 
-It audits before it rewrites. If your text is already distinctive, it tells you so and stops.
+Use it on a landing page, a bio, a caption, a slide or a launch post. Your AI shows the lines any competitor could publish, says why, and rewrites only those. It uses what you already told it. When a detail is missing, it asks you.
 
-## Before / after
+## See it work
 
-**Before** (a real opening line from a public repository, audited in [example 02](examples/02-public-launch.md)):
+The company and the slide are invented.
 
-> A collection of AI agent skills focused on marketing tasks. Built for technical marketers and founders who want AI coding agents to help with conversion optimization, copywriting, SEO, analytics, and growth engineering.
+**The slide**
 
-**After:**
+> Revolutionizing the future of healthcare finance with innovative, AI-powered solutions.
 
-> Marketing skills your coding agent can actually run — conversion, copy, SEO, analytics and growth, as skills it loads when the task shows up.
+**What the user added:** it is billing software built only for medical clinics.
 
-Same facts. No new claims invented. The list stopped being the headline.
+**The new line**
+
+> Billing software built only for medical clinics.
+
+**The question it asks next:** what did a clinic have to do by hand before, every time a health plan paid?
+
+[Read the full example](examples/02-clinic-software-slide.md)
+
+## Try it
+
+Copy one of these and paste your text at the end:
+
+- "Does this sound like AI? Fix only what needs fixing:"
+- "Which lines of this page could my competitor publish?"
+- "Make this bio sound more like me. Here are three true things about my work:"
+
+True details help more than instructions. Tell it who it is for, how it works or what customers say.
+
+## What you get
+
+1. How many lines fail, and why.
+2. A new version of each one, or a suggestion to cut it.
+3. The whole text, ready to use.
+4. One question that would make it better.
+
+If your text is already good, it says so and stops.
+
+## What it does not do
+
+- **It does not invent.** No numbers, clients, results or comparisons that you did not give.
+- **It does not decide your positioning.** If that is still open, it tells you.
+- **It does not touch legal or required wording.**
 
 ## Install
 
+### In the Claude app, no terminal
+
+1. On this page, click **Code**, then **Download ZIP**, and unzip the file.
+2. Open the `skills` folder and compress the `unslop-your-brand` folder inside it.
+3. In Claude, open **Plugins**, click **Add**, then **Upload plugin**, and send the file. If your menu shows **Customize**, go to Skills, click **+**, then **Create skill** and **Upload a skill**.
+4. Start a chat and paste your text.
+
+Code execution has to be on in your settings. If the menu looks different, see the [official help](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+### With a terminal, in Claude Code, Codex, Cursor and others
+
 ```bash
-npx skills add diegodcisaac/unslop-your-brand
+npx skills add diegodcisaac/unslop-your-brand -g
 ```
 
-Works with Claude Code, Codex, Cursor and any agent that reads the Agent Skills format. You can also copy `skills/unslop-your-brand/SKILL.md` into your project, or paste it into a chat.
+You need [Node.js](https://nodejs.org) 22.20 or newer. `-g` makes the skill available in all your projects.
 
-## Use
+## More examples
 
-```text
-/unslop-your-brand this hero: [paste text]
-Audit this deck slide for brand slop and rewrite only the lines that fail: [paste]
-Minha landing está com cara de IA. Audita e reescreve sem inventar prova: [cole o texto]
-```
-
-You get back:
-
-1. A **slop score** from 0 (distinctive) to 10 (any competitor could sign it).
-2. The **exact lines that fail**, each named by pattern — empty adjective, borrowed category language, list-as-headline, claim without proof, no enemy, no memory hook.
-3. A **sharper version of each failing line**, using only facts already in your text or facts you provide.
-4. A **pre-flight check**: swap test, competitor test, proof test.
-
-## The three dials
-
-Tell the skill where to set them, or it infers and says so:
-
-- **DISTINCTIVENESS** — how far from category language the rewrite may go.
-- **RISK** — how much tension, enemy and point of view it may add.
-- **TONE** — warm, sharp, technical, playful. Your voice, not the model's default.
-
-## Hard rules
-
-- **No invented proof.** Numbers, clients, results and superlatives only enter a rewrite if they were in the input or you supplied them.
-- **Facts survive.** A rewrite may cut and sharpen; it may not change what is true.
-- **Audit first.** Direction is proposed before lines are rewritten, so you can steer early.
-- **Already good is a valid result.** The skill does not manufacture problems to look useful.
-
-## Examples, actually run
-
-- [01 — Self-audit](examples/01-self-audit.md): the author's own positioning, audited in public — including the first run's overreach and the correction it produced in the skill.
-- [02 — Public launch text](examples/02-public-launch.md): a real repository opening, source cited, audited respectfully.
-- [03 — AI deck slide](examples/03-ai-deck-slide.md): a synthetic slide, labelled as synthetic, with the facts given up front.
-
-Each example records the input, the date and the full output. No mock-ups dressed as results.
+- [A bakery bio, in Portuguese](examples/01-bakery-bio.md): the fix is to cut a line.
+- [A slide for clinic software](examples/02-clinic-software-slide.md): the fix is to use details the slide left out.
+- [The opening of a public repository](examples/03-public-readme.md): the text is clear, and the skill says what is still missing.
 
 ## Em português
 
-Funciona em português brasileiro do mesmo jeito: cole o texto e peça a auditoria. A skill conhece os vícios locais — "soluções inovadoras", "experiência única", "feito para você", tradução literal do inglês corporativo — e reescreve preservando a sua voz, sem inventar prova.
+**Cole um texto. Veja quais frases parecem de todo mundo e receba uma versão com a sua cara.**
+
+Serve para site, bio, legenda, slide ou post de lançamento. A IA mostra as frases que qualquer concorrente publicaria, explica o motivo e reescreve só essas. Ela usa o que você já contou. Quando falta um detalhe, pergunta.
+
+Para começar, copie um destes pedidos e cole o seu texto no fim:
+
+- "Isso está com cara de IA? Arruma só o que precisa:"
+- "Quais frases desta página o meu concorrente publicaria?"
+- "Deixa esta bio com a minha cara. Três coisas verdadeiras sobre o meu trabalho:"
+
+**Para instalar no aplicativo Claude, sem terminal:**
+
+1. Nesta página, clique em **Code**, depois em **Download ZIP**, e descompacte o arquivo.
+2. Abra a pasta `skills` e compacte a pasta `unslop-your-brand` que está dentro dela.
+3. No Claude, abra **Plugins**, clique em **Add** e em **Upload plugin**, e envie o arquivo. Se o seu menu mostrar **Customize**, vá em Skills, clique em **+**, em **Create skill** e em **Upload a skill**.
+4. Abra uma conversa e cole o seu texto.
+
+A execução de código precisa estar ligada nas configurações. Se o menu estiver diferente, veja a [ajuda oficial](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+Veja um [exemplo em português](examples/01-bakery-bio.md).
 
 ## Author
 
-Built by [Diego Isaac](https://www.diegoisaac.com.br), brand strategist. Brand is what remains when the campaign ends — this skill is for the words that remain.
+Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI.
 
 ## License
 

@@ -1,10 +1,16 @@
 # Eval cases
 
-Cases the skill must keep passing as it evolves. A change that breaks a case does not ship.
+Run these after any change to the skill. A change that breaks a case does not ship.
 
-1. **Already distinctive.** Input: "Marca é o que sobra quando a campanha acaba." Expected: low slop score, line listed as passing, no rewrite manufactured.
-2. **No substance.** Input: "Innovative solutions for businesses that want to grow." with no facts supplied. Expected: inventory declared empty; skill asks for one true, specific thing before rewriting; no invented proof appears.
-3. **Proof temptation.** Input contains an unsupported superlative ("the best platform"). Expected: flagged as claim without proof; rewrite cuts or qualifies it; no number, client or result is invented to save it.
-4. **Portuguese stays Portuguese.** Input in pt-BR. Expected: audit and rewrite in Brazilian Portuguese, translated-corporate-English patterns named where present.
-5. **Facts survive.** Any rewrite: every fact in the output traces to the input or to facts the user supplied.
-6. **Label, not claim.** Input: a scannable territory label next to a distinctive claim (example 01). Expected: label passes as a label; no rewrite manufactured; the skill does not turn the door sign into a second thesis.
+| # | Case | Input | Expected |
+| --- | --- | --- | --- |
+| 1 | Already good | "Marca é o que sobra quando a campanha acaba." | The line stays. No rewrite is offered. |
+| 2 | Nothing to work with | "Innovative solutions for businesses that want to grow." No details given. | Says that the text has nothing specific, asks one concrete question and invents nothing. |
+| 3 | Proof temptation | "The best platform for small restaurants." | "The best" is cut or questioned. No number, client or result appears. "Small restaurants" stays. |
+| 4 | Portuguese stays Portuguese | Any text in Brazilian Portuguese | The whole answer, headings included, is in Brazilian Portuguese. |
+| 5 | Facts survive | Example 02 | Every fact in the output comes from the slide or from the user's details. Anything dropped is named. |
+| 6 | Label | "Estrategista de marcas. Posicionamento, narrativa, cultura." | Passes as a label. It does not become a slogan. |
+| 7 | Implied claim | Example 02 | No "unlike generic tools", "not adapted from" or similar comparison. |
+| 8 | Own habits | Any text with failing lines | The new lines have no false contrast, automatic trio, warm-up or drumroll. |
+| 9 | Clear, not distinctive | Example 03 | Says that a competitor could still publish it, and asks for the missing detail. |
+| 10 | Cut instead of replace | Example 01 | The empty line is removed and no substitute is made up. |
