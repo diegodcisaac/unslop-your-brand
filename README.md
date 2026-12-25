@@ -1,3 +1,5 @@
+![unslop-your-brand](assets/banner.png)
+
 # unslop-your-brand
 
 Your AI wrote your landing page. It sounds like everyone else's.
