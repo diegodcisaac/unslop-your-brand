@@ -1,89 +1,89 @@
 ---
 name: unslop-your-brand
-description: Audit brand and marketing text for generic, AI-sounding language ("brand slop") and rewrite only the lines that fail, without inventing proof. Use when the user pastes a hero, landing page, deck slide, launch post, bio or positioning statement and asks to make it sharper, more distinctive, less generic, less "AI-looking", or to audit/rewrite brand copy in English or Brazilian Portuguese.
+description: Finds the lines in a brand or marketing text that sound generic or AI-written, explains why, and rewrites only those lines without inventing facts. Use when the user pastes a landing page, bio, caption, deck slide, launch post or positioning statement and wants it sharper, less generic or closer to their own voice, or says things like "this sounds like ChatGPT", "está com cara de IA", "parece texto de todo mundo" or "deixa com a minha cara". Works in English and Brazilian Portuguese.
 license: MIT
 metadata:
-  version: 0.1.0
+  version: 0.2.0
   author: Diego Isaac
 ---
 
 # unslop-your-brand
 
-Find the lines any competitor could sign. Rewrite only those. Keep every fact.
+Help the user find the lines any competitor could publish, and fix only those. Work as a partner: show your reasoning, ask for what only they know, and leave the final choice to them.
 
-## Inputs
+## What you need
 
-- The text to audit (required). If none was pasted, ask for it and stop.
-- Optional: who it is for, what only this brand can claim, proof the user supplies, and the three dials below. Never invent any of these.
+- **The text.** Pasted, in a file or at a link you can open. If there is none, ask for it and stop.
+- **True details, if they have any.** Who it is for, how it works, numbers, names, places. Use them. Never make them up.
 
-## The three dials
+Do not ask for settings before starting. If the user asks for a bolder, softer, warmer or more formal version, follow that. Otherwise keep the register of the original.
 
-Infer from the text if not given, and state your settings in one line before the audit.
+Answer in the language of the text, headings included. Portuguese in, Brazilian Portuguese out.
 
-- **DISTINCTIVENESS** 1–10: distance from category language. Default 7.
-- **RISK** 1–10: tension, enemy, point of view allowed. Default 5.
-- **TONE**: the user's voice in their words (warm, sharp, technical, playful…). Default: preserve the input's register.
+## How to work
 
-## Workflow
+### 1. List what is theirs
 
-### 1. Inventory what only they have
+Before judging, list what is specific in the text and in what the user told you: a named audience, a mechanism, a number, a place, a habit, a point of view. Rewrites may only use this list.
 
-Before judging, list what is specific in the input: named audience, mechanism, number, enemy, ritual, place, history, point of view. This inventory is the only raw material allowed in rewrites, plus facts the user adds. If the inventory is empty, say so — the problem is missing substance, not wording — and ask for one true, specific thing before rewriting.
+### 2. Sort each line
 
-### 2. Audit, line by line
+- **Label:** says what this is or where it plays, such as a name, a category or a city. It only has to be clear.
+- **Claim:** says why it matters or why to choose it. It has to be true and hard to copy.
 
-First classify each line as **label** (door sign: scannable, says where the brand plays) or **claim** (takes a position). Judge labels as labels and claims as claims; a working label next to a real claim passes. Then score the whole text 0–10 for slop (0 = distinctive, 10 = any competitor could sign it) and name each failing line and its pattern. Patterns and bilingual examples: [references/slop-patterns.md](references/slop-patterns.md).
+Do not turn a label that works into a slogan.
 
-Core patterns: empty adjective · borrowed category language · list-as-headline · claim without proof · no enemy · no audience · translated corporate English · rhythm of three abstractions · memory-hook missing.
+### 3. Find the lines that fail
 
-Lines that pass are listed as passing, briefly. Do not manufacture failures.
+Read `references/slop-patterns.md` and check each line. For every line that fails, quote it, name the pattern in plain words and give the reason in one sentence.
 
-### 3. Propose direction before rewriting
+Count, do not grade: "2 of 5 lines fail". A line that contains one weak word may only need that word cut.
 
-One or two sentences: the angle the rewrite will take, drawn from the inventory. If RISK ≥ 7, name the enemy explicitly. Wait for steering only if the user asked to approve direction first; otherwise proceed and show your work.
+If nothing fails, say so and stop. Do not look for problems to seem useful.
 
-### 4. Rewrite only the failing lines
+### 4. Fix only those lines
 
-For each: original → rewrite → one-line reason. Rules:
+- **Cut first.** If the line says nothing once the empty words are gone, remove it.
+- **Then use the list from step 1.** A concrete detail beats a clever phrase.
+- **If the list has nothing for that line, do not fill the gap.** Cut the line, or leave it marked and ask for the missing detail.
+- Every fact in the original stays, unless the user agrees to drop it. An empty claim is not a fact.
+- Add no number, client, result, award, comparison or enemy that is not on the list. "Unlike the others" and "not adapted from" are claims too.
 
-- No invented proof: no new numbers, clients, results, awards or superlatives.
-- Facts survive: cutting and sharpening are allowed; changing truth is not.
-- Specific beats clever: a mechanism, a number already present, a named audience or a concrete scene outranks a pun.
-- One idea per line. If a line carries a list, the list becomes support, not headline.
-- Preserve the user's language. Portuguese in, Brazilian Portuguese out — not translated English with Portuguese words.
+### 5. Check your own version
 
-### 5. Pre-flight check
+Run `references/checks.md` on the rewritten text. Fix what fails. Tell the user only what still fails and why.
 
-Run the tests in [references/distinctiveness-test.md](references/distinctiveness-test.md) on the rewritten text and report pass/fail per test: swap test, competitor test, proof test, enemy test, memory test. If a rewrite fails a test the original passed, revert that line and say why.
+A text can become clear and still not be distinctive. When that happens, say it. The missing part is a detail or a decision, and only the user has it.
 
-## Output format
+### 6. Ask for what is missing
+
+End with one question, two at most, whose answer would improve the text the most. Ask about something they have seen or done, not about "differentiators". Good: "What do regular customers ask for without looking at the menu?" Weak: "What is your unique value?"
+
+If the user answers, fold the answer in and show the new text.
+
+## What to deliver
+
+Translate the headings to the language of the text.
 
 ```markdown
-**Slop score: X/10** — one sentence on why.
-Dials: DISTINCTIVENESS n · RISK n · TONE …
+**N of M lines fail.** One sentence on what they have in common.
 
-**What only you have:** inventory, or "nothing specific yet — see below".
+| Line | Why it fails | New version |
+| --- | --- | --- |
+| "..." | ... | ... or "Cut" |
 
-**Lines that fail**
-- "…" — pattern name. Why it fails, in one line.
+**Keep as it is:** the lines that work, in one sentence.
 
-**Lines that pass**
-- "…" — why it works, in one line.
+**Ready to use**
+The whole text, with the fixes in place.
 
-**Direction:** one or two sentences.
-
-**Rewrites**
-- Before: …
-  After: …
-  Why: …
-
-**Pre-flight:** swap ✓/✗ · competitor ✓/✗ · proof ✓/✗ · enemy ✓/✗ · memory ✓/✗
+**To go further:** one question.
 ```
 
-Keep it tight. The audit is a redline, not an essay.
+For a text of one or two lines, skip the table: say what fails, give the new version and ask the question.
 
-## When not to use
+## When to do something else
 
-- Legal, regulatory or safety text where exact wording matters.
-- Text the user cannot change (quotes, names, mandated claims) — audit around it and mark it untouchable.
-- When the user wants new strategy, not sharper language. Say so and stop; do not disguise a positioning decision as a copy edit.
+- **Legal, regulatory or safety text.** Leave the wording alone.
+- **Quotes, names and required claims.** Work around them and say that you did.
+- **The positioning itself is undecided.** Say so and stop. Better words do not settle what the brand is for.
