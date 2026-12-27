@@ -1,4 +1,7 @@
-![unslop-your-brand](assets/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.jpg">
+  <img src="assets/banner-en.jpg" alt="Banner. On the left, the name Unslop Your Brand and the line: Your AI finds the lines any competitor could publish and fixes only those. On the right, Chocolat the bear at work">
+</picture>
 
 # unslop-your-brand
 
@@ -37,6 +40,8 @@ Copy one of these and paste your text at the end:
 True details help more than instructions. Tell it who it is for, how it works or what customers say.
 
 ## What you get
+
+![Chocolat, a brown bear with a white flower by her ear, holds up one short note. The strips she cut lie on the floor](assets/chocolat-cena.jpg)
 
 1. How many lines fail, and why.
 2. A new version of each one, or a suggestion to cut it.
@@ -78,6 +83,11 @@ You need [Node.js](https://nodejs.org) 22.20 or newer. `-g` makes the skill avai
 
 ## Em português
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Unslop Your Brand e a frase: A IA mostra as frases que qualquer concorrente publicaria e corrige só essas. À direita, a ursa Chocolat em cena">
+</picture>
+
 **Cole um texto. Veja quais frases parecem de todo mundo e receba uma versão com a sua cara.**
 
 Serve para site, bio, legenda, slide ou post de lançamento. A IA mostra as frases que qualquer concorrente publicaria, explica o motivo e reescreve só essas. Ela usa o que você já contou. Quando falta um detalhe, pergunta.
@@ -101,7 +111,9 @@ Veja um [exemplo em português](examples/01-bakery-bio.md).
 
 ## Author
 
-Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI.
+<img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, a brown bear with a small white flower by her ear">
+
+Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI, with the help of Chocolat, the personal AI assistant you see in the pictures.
 
 ## License
 
