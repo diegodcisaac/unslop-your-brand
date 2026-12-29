@@ -1,96 +1,39 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.jpg">
-  <img src="assets/banner-en.jpg" alt="Banner. On the left, the name Unslop Your Brand and the line: Your AI finds the lines any competitor could publish and fixes only those. On the right, Chocolat the bear at work">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Unslop Your Brand e a frase: A IA identifica as frases genéricas do texto e reescreve apenas essas. À direita, a ursa Chocolat em cena">
 </picture>
 
 # unslop-your-brand
 
-**Paste a text. See which lines sound like everyone else's, and get a version that sounds like you.**
-
-[Em português](#em-português)
-
-Use it on a landing page, a bio, a caption, a slide or a launch post. Your AI shows the lines any competitor could publish, says why, and rewrites only those. It uses what you already told it. When a detail is missing, it asks you.
-
-## See it work
-
-The company and the slide are invented.
-
-**The slide**
-
-> Revolutionizing the future of healthcare finance with innovative, AI-powered solutions.
-
-**What the user added:** it is billing software built only for medical clinics.
-
-**The new line**
-
-> Billing software built only for medical clinics.
-
-**The question it asks next:** what did a clinic have to do by hand before, every time a health plan paid?
-
-[Read the full example](examples/02-clinic-software-slide.md)
-
-## Try it
-
-Copy one of these and paste your text at the end:
-
-- "Does this sound like AI? Fix only what needs fixing:"
-- "Which lines of this page could my competitor publish?"
-- "Make this bio sound more like me. Here are three true things about my work:"
-
-True details help more than instructions. Tell it who it is for, how it works or what customers say.
-
-## What you get
-
-![Chocolat, a brown bear with a white flower by her ear, holds up one short note. The strips she cut lie on the floor](assets/chocolat-cena.jpg)
-
-1. How many lines fail, and why.
-2. A new version of each one, or a suggestion to cut it.
-3. The whole text, ready to use.
-4. One question that would make it better.
-
-If your text is already good, it says so and stops.
-
-## What it does not do
-
-- **It does not invent.** No numbers, clients, results or comparisons that you did not give.
-- **It does not decide your positioning.** If that is still open, it tells you.
-- **It does not touch legal or required wording.**
-
-## Install
-
-### In the Claude app, no terminal
-
-1. On this page, click **Code**, then **Download ZIP**, and unzip the file.
-2. Open the `skills` folder and compress the `unslop-your-brand` folder inside it.
-3. In Claude, open **Plugins**, click **Add**, then **Upload plugin**, and send the file. If your menu shows **Customize**, go to Skills, click **+**, then **Create skill** and **Upload a skill**.
-4. Start a chat and paste your text.
-
-Code execution has to be on in your settings. If the menu looks different, see the [official help](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
-
-### With a terminal, in Claude Code, Codex, Cursor and others
-
-```bash
-npx skills add diegodcisaac/unslop-your-brand -g
-```
-
-You need [Node.js](https://nodejs.org) 22.20 or newer. `-g` makes the skill available in all your projects.
-
-## More examples
-
-- [A bakery bio, in Portuguese](examples/01-bakery-bio.md): the fix is to cut a line.
-- [A slide for clinic software](examples/02-clinic-software-slide.md): the fix is to use details the slide left out.
-- [The opening of a public repository](examples/03-public-readme.md): the text is clear, and the skill says what is still missing.
-
-## Em português
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
-  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Unslop Your Brand e a frase: A IA mostra as frases que qualquer concorrente publicaria e corrige só essas. À direita, a ursa Chocolat em cena">
-</picture>
-
 **Identifique em um texto as frases que qualquer concorrente poderia assinar e receba uma versão com a identidade da sua marca.**
 
+[English version](README.en.md)
+
+> **Sobre o idioma.** As instruções da skill estão em inglês. Ela funciona em português do Brasil e em inglês e responde no idioma do texto.
+
+A unslop-your-brand é uma skill: um pacote de instruções que orienta um agente de IA na execução de um método.
+
 Use em páginas de site, bios, legendas, slides e posts de lançamento. A IA aponta as frases genéricas, explica o motivo e reescreve apenas essas. O texto novo parte do que você já informou. Quando falta um detalhe, ela pergunta.
+
+## Exemplo
+
+A empresa e o slide são fictícios. O original está em inglês.
+
+**O slide**
+
+> Revolucionando o futuro das finanças da saúde com soluções inovadoras, baseadas em IA.
+
+**O detalhe que o usuário informou:** é um software de faturamento feito apenas para clínicas médicas.
+
+**A nova frase**
+
+> Software de faturamento feito apenas para clínicas médicas.
+
+**A próxima pergunta:** o que a clínica precisava fazer à mão, antes, a cada pagamento de um plano de saúde?
+
+Leia o [exemplo completo](examples/02-clinic-software-slide.md) (em inglês).
+
+## Como usar
 
 Adapte um destes pedidos e cole o seu texto no fim:
 
@@ -98,7 +41,28 @@ Adapte um destes pedidos e cole o seu texto no fim:
 - "Quais frases desta página o meu concorrente publicaria?"
 - "Deixa esta bio com a minha cara. Três coisas verdadeiras sobre o meu trabalho:"
 
-**Instalação no aplicativo Claude, sem terminal:**
+Detalhes verdadeiros ajudam mais do que instruções. Informe para quem é o produto, como ele funciona ou o que os clientes dizem.
+
+## Entregas
+
+![Chocolat, uma ursa marrom com uma flor branca junto à orelha, ergue um bilhete curto. As tiras que ela cortou estão no chão](assets/chocolat-cena.jpg)
+
+1. Quantas frases falham, e por quê.
+2. Uma nova versão de cada uma, ou a recomendação de cortar.
+3. O texto completo, pronto para usar.
+4. Uma pergunta cuja resposta melhoraria o texto.
+
+Se o texto já estiver bom, a skill informa e para.
+
+## Limites
+
+- **Números, clientes, resultados e comparações vêm apenas de você.** A skill não inventa fatos.
+- **A definição do posicionamento está fora do escopo.** Se ele ainda estiver em aberto, a skill informa.
+- **Textos legais e obrigatórios não são alterados.**
+
+## Instalação
+
+### No aplicativo Claude, sem terminal
 
 1. Nesta página, clique em **Code** e em **Download ZIP**. Descompacte o arquivo.
 2. Abra a pasta `skills` e compacte a pasta `unslop-your-brand`, que está dentro dela.
@@ -107,14 +71,28 @@ Adapte um destes pedidos e cole o seu texto no fim:
 
 A execução de código precisa estar ativada nas configurações. Se o menu for diferente, consulte a [ajuda oficial](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
-Consulte também um [exemplo em português](examples/01-bakery-bio.md).
+### No Claude Code, no Codex, no Cursor e em outros agentes, com terminal
 
-## Author
+```bash
+npx skills add diegodcisaac/unslop-your-brand -g
+```
 
-<img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, a brown bear with a small white flower by her ear">
+Requer [Node.js](https://nodejs.org) 22.20 ou superior. A opção `-g` instala a skill para todos os projetos.
 
-Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI, with the help of Chocolat, the personal AI assistant you see in the pictures.
+## Mais exemplos
 
-## License
+Os três arquivos são apresentados em inglês. O texto da padaria e a resposta da skill estão em português.
 
-MIT. See [LICENSE](LICENSE).
+- [A bio de uma padaria, em português](examples/01-bakery-bio.md): a correção é cortar uma frase.
+- [Um slide de software para clínicas](examples/02-clinic-software-slide.md): a correção é usar os detalhes que o slide omitiu.
+- [A abertura de um repositório público](examples/03-public-readme.md): o texto é claro, e a skill indica o que ainda falta.
+
+## Autor
+
+<img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, uma ursa marrom com uma pequena flor branca junto à orelha">
+
+[Diego Isaac](https://diegoisaac.com.br) é estrategista de marcas e desenvolve skills de IA para estratégia, marca e comunicação. A Chocolat, sua assistente pessoal de IA, colaborou no projeto e aparece nas imagens desta página.
+
+## Licença
+
+[MIT](LICENSE).
