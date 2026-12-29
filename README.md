@@ -88,26 +88,26 @@ You need [Node.js](https://nodejs.org) 22.20 or newer. `-g` makes the skill avai
   <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Unslop Your Brand e a frase: A IA mostra as frases que qualquer concorrente publicaria e corrige só essas. À direita, a ursa Chocolat em cena">
 </picture>
 
-**Cole um texto. Veja quais frases parecem de todo mundo e receba uma versão com a sua cara.**
+**Identifique em um texto as frases que qualquer concorrente poderia assinar e receba uma versão com a identidade da sua marca.**
 
-Serve para site, bio, legenda, slide ou post de lançamento. A IA mostra as frases que qualquer concorrente publicaria, explica o motivo e reescreve só essas. Ela usa o que você já contou. Quando falta um detalhe, pergunta.
+Use em páginas de site, bios, legendas, slides e posts de lançamento. A IA aponta as frases genéricas, explica o motivo e reescreve apenas essas. O texto novo parte do que você já informou. Quando falta um detalhe, ela pergunta.
 
-Para começar, copie um destes pedidos e cole o seu texto no fim:
+Adapte um destes pedidos e cole o seu texto no fim:
 
 - "Isso está com cara de IA? Arruma só o que precisa:"
 - "Quais frases desta página o meu concorrente publicaria?"
 - "Deixa esta bio com a minha cara. Três coisas verdadeiras sobre o meu trabalho:"
 
-**Para instalar no aplicativo Claude, sem terminal:**
+**Instalação no aplicativo Claude, sem terminal:**
 
-1. Nesta página, clique em **Code**, depois em **Download ZIP**, e descompacte o arquivo.
-2. Abra a pasta `skills` e compacte a pasta `unslop-your-brand` que está dentro dela.
-3. No Claude, abra **Plugins**, clique em **Add** e em **Upload plugin**, e envie o arquivo. Se o seu menu mostrar **Customize**, vá em Skills, clique em **+**, em **Create skill** e em **Upload a skill**.
-4. Abra uma conversa e cole o seu texto.
+1. Nesta página, clique em **Code** e em **Download ZIP**. Descompacte o arquivo.
+2. Abra a pasta `skills` e compacte a pasta `unslop-your-brand`, que está dentro dela.
+3. No Claude, abra **Plugins**, clique em **Add** e em **Upload plugin** e envie o arquivo compactado. Se o menu exibir **Customize**, acesse Skills, clique em **+**, em **Create skill** e em **Upload a skill**.
+4. Inicie uma conversa e cole o texto.
 
-A execução de código precisa estar ligada nas configurações. Se o menu estiver diferente, veja a [ajuda oficial](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+A execução de código precisa estar ativada nas configurações. Se o menu for diferente, consulte a [ajuda oficial](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
-Veja um [exemplo em português](examples/01-bakery-bio.md).
+Consulte também um [exemplo em português](examples/01-bakery-bio.md).
 
 ## Author
 
